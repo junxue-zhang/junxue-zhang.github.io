@@ -17,15 +17,15 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Welcome to my homepage. I am currently a PhD Candidate at Hong Kong University of Science and Technology, Department of Industrial Engineering and Decision Analytics (IEDA).
+Welcome to my homepage. I am a PhD graduate at Hong Kong University of Science and Technology, Department of Industrial Engineering and Decision Analytics (IEDA).
 
-My research interest includes *OM-Marketing Interface*, *Supply Chain Management* and *Service Operations*. Link to [CV](cv_junxue.pdf) (Updated 2025.03).
+My research interest includes *OM-Marketing Interface*, *Supply Chain Management* and *Service Operations*. Link to [CV](cv_junxue.pdf) (Updated 2026.09).
 
 ****
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 # 📖 Educations
-- *2020.09 - present*, **Hong Kong University of Science and Technology** (Hong Kong SAR, China), Doctor of Philosophy in Decision Analytics (Ongoing) and Master of Philosophy in Decision Analytics (Graduated)
+- *2020.09 - 2025.08*, **Hong Kong University of Science and Technology** (Hong Kong SAR, China), Doctor of Philosophy in Decision Analytics <!-- and Master of Philosophy in Decision Analytics -->
 
   Advisors: [Chenguang (Allen) Wu](https://allenwu.people.ust.hk/) and [Ying-Ju Chen](https://imchen.people.ust.hk/)
 
@@ -35,20 +35,23 @@ My research interest includes *OM-Marketing Interface*, *Supply Chain Management
 
 - *2014.09 - 2018.06*, **Shanghai Jiao Tong University** (Shanghai, China), Bachelor of Science in Mechanical Engineering
 
-# ✒️ Selected Works 
+# ✒️ Research
 
+- [Bundling with Multiple Add-ons](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4991578), Minor Revision at *Manufacturing & Service Operations Management*, **Junxue Zhang**, Allen Wu, Duo Shi, Ying-Ju Chen
+
+  Presented at POMS-HK 2023 (HK PolyU)
+
+- **Queue Visibility Decisions in Customer-Intensive Services**, *Under Review*, **Junxue Zhang**, Allen Wu, Chong Zhang, Ying-Ju Chen
+
+  Presented at MSOM 2024 (University of Minnesota), POMS-HK 2024 (HKUST)
+
+- **Risk Pooling in Light of Quick Response**, *Working in Progress*, **Junxue Zhang**, Ye (Angelina) Liu, Allen Wu, Ying-Ju Chen
+
+  Presented at POMS-HK 2025 (CUHK-SZ)
 
 - **Retailer-driven Bundling in Light of Strategic Inventories**, *Working in Progress*, **Junxue Zhang**, Allen Wu, Ying-Ju Chen
 
   Presented at MSOM 2024 (University of Minnesota)
-
-- **Queue Visibility Decisions in Customer-Intensive Services**, *Working in Progress*, **Junxue Zhang**, Allen Wu, Ying-Ju Chen
-
-  Presented at MSOM 2024 (University of Minnesota), POMS-HK 2024 (HKUST)
-
-- [Bundling with Multiple Add-ons](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4991578), Major Revision at *Manufacturing & Service Operations Management*, **Junxue Zhang**, Allen Wu, Duo Shi, Ying-Ju Chen
-
-  Presented at POMS-HK 2023 (HK PolyU)
 
 - [Microscale Two-Dimensional (2D) Temperature Mapping by Ratiometric Fluorescence Imaging under Orthogonal Excitations](https://www.sciencedirect.com/science/article/pii/S0894177718301821), *Experimental Thermal and Fluid Science*, 94:168-171, 2018, Chen Chen, Tong Shen, Zhidong Du, **Junxue Zhang**, Jicheng Wang, Amy Marconnet, Liang Pan
 
