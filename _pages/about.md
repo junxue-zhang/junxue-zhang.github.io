@@ -17,9 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Welcome to my homepage. I am a PhD graduate at Hong Kong University of Science and Technology, Department of Industrial Engineering and Decision Analytics (IEDA).
+Welcome to my homepage. I am a PhD graduate of Hong Kong University of Science and Technology, Department of Industrial Engineering and Decision Analytics (IEDA).
 
-My research interest includes *OM-Marketing Interface*, *Supply Chain Management* and *Service Operations*. Link to [CV](cv_junxue.pdf) (Updated 2026.09).
+My research interests include *OM-Marketing Interface*, *Supply Chain Management* and *Service Operations*. Link to [CV](cv_junxue.pdf) (Updated 2026.09).
 
 ****
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
@@ -45,7 +45,7 @@ My research interest includes *OM-Marketing Interface*, *Supply Chain Management
 
   Presented at MSOM 2024 (University of Minnesota), POMS-HK 2024 (HKUST)
 
-- **Risk Pooling in Light of Quick Response**, *Working in Progress*, **Junxue Zhang**, Ye (Angelina) Liu, Allen Wu, Ying-Ju Chen
+- **Risk Pooling in Light of Quick Response**, *Working in Progress*, **Junxue Zhang**, Ye (Angelina) Liu, Allen Wu
 
   Presented at POMS-HK 2025 (CUHK-SZ)
 
