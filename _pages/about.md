@@ -41,7 +41,7 @@ My research interests include *OM-Marketing Interface*, *Supply Chain Management
 
   Presented at POMS-HK 2023 (HK PolyU)
 
-- **Queue Visibility Decisions in Customer-Intensive Services**, *Under Review*, **Junxue Zhang**, Allen Wu, Chong Zhang, Ying-Ju Chen
+- [Queue Visibility Decisions in Customer-Intensive Services](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6611098), *Under Review*, **Junxue Zhang**, Allen Wu, Chong Zhang, Ying-Ju Chen
 
   Presented at MSOM 2024 (University of Minnesota), POMS-HK 2024 (HKUST)
 
