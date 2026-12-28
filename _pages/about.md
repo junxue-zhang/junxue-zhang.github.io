@@ -17,19 +17,19 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Welcome to my homepage. I am a PhD graduate of Hong Kong University of Science and Technology, Department of Industrial Engineering and Decision Analytics (IEDA).
+Welcome to my homepage. I am a *Postdoctoral Fellow* at the Hong Kong University of Science and Technology (HKUST), Department of Industrial Engineering and Decision Analytics (IEDA).
 
-My research interests include *OM-Marketing Interface*, *Supply Chain Management* and *Service Operations*. Link to [CV](cv_junxue.pdf) (Updated 2026.09).
+My research interests include *OM-Marketing Interface*, *Supply Chain Resilience* and *Service Operations*. Link to [CV](cv-junxue-zhang.pdf) (Updated 2026.12).
 
 ****
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 # 📖 Educations
-- *2020.09 - 2025.08*, **Hong Kong University of Science and Technology** (Hong Kong SAR, China), Doctor of Philosophy in Decision Analytics <!-- and Master of Philosophy in Decision Analytics -->
+- *2020.09 - 2025.10*, **Hong Kong University of Science and Technology** (Hong Kong SAR, China), Doctor of Philosophy in Decision Analytics <!-- and Master of Philosophy in Decision Analytics -->
 
   Advisors: [Chenguang (Allen) Wu](https://allenwu.people.ust.hk/) and [Ying-Ju Chen](https://imchen.people.ust.hk/)
 
-- *2018.09 - 2019.06*, **Hong Kong University** (Hong Kong SAR, China), Master of Science in Business Analytics
+- *2018.09 - 2019.11*, **Hong Kong University** (Hong Kong SAR, China), Master of Science in Business Analytics
 
 - *2016.08 - 2018.05*, **Purdue University** (West Lafayette, IN, USA), Bachelor of Science in Mechanical Engineering (Founded by SJTU-Purdue 2+2 Dual Degree Program), Alumni of [uSMART](https://engineering.purdue.edu/uSMART/people) Research Team
 
@@ -37,17 +37,13 @@ My research interests include *OM-Marketing Interface*, *Supply Chain Management
 
 # ✒️ Research
 
-- [Bundling with Multiple Add-ons](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4991578), Minor Revision at *Manufacturing & Service Operations Management*, **Junxue Zhang**, Allen Wu, Duo Shi, Ying-Ju Chen
-
-  Presented at POMS-HK 2023 (HK PolyU)
+- [Bundling with Multiple Add-ons](https://pubsonline.informs.org/doi/abs/10.1287/msom.2024.1522), Forthcoming in *Manufacturing & Service Operations Management*, **Junxue Zhang**, Allen Wu, Duo Shi, Ying-Ju Chen
 
 - [Queue Visibility Decisions in Customer-Intensive Services](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6611098), *Under Review*, **Junxue Zhang**, Allen Wu, Chong Zhang, Ying-Ju Chen
 
-  Presented at MSOM 2024 (University of Minnesota), POMS-HK 2024 (HKUST)
+  Presented at MSOM 2024 (University of Minnesota)
 
 - **Risk Pooling in Light of Quick Response**, *Working in Progress*, **Junxue Zhang**, Ye (Angelina) Liu, Allen Wu
-
-  Presented at POMS-HK 2025 (CUHK-SZ)
 
 - **Retailer-driven Bundling in Light of Strategic Inventories**, *Working in Progress*, **Junxue Zhang**, Allen Wu, Ying-Ju Chen
 
@@ -56,6 +52,7 @@ My research interests include *OM-Marketing Interface*, *Supply Chain Management
 - [Microscale Two-Dimensional (2D) Temperature Mapping by Ratiometric Fluorescence Imaging under Orthogonal Excitations](https://www.sciencedirect.com/science/article/pii/S0894177718301821), *Experimental Thermal and Fluid Science*, 94:168-171, 2018, Chen Chen, Tong Shen, Zhidong Du, **Junxue Zhang**, Jicheng Wang, Amy Marconnet, Liang Pan
 
 # 🥇 Awards and Honors
+- Postgraduate Scholarship (Hong Kong PGS, 2020-2025)
 - Teaching Assistant Excellence Award (HKUST, 2024)
 - RedBird Academic Excellence Award for Continuing PhD (HKUST, 2024)
 - Dean’s Honours List, BA Program Scholarship (HKU, 2019)
@@ -70,8 +67,8 @@ My research interests include *OM-Marketing Interface*, *Supply Chain Management
 
 
 # 🧰 Services 
--  Reviewer for *Naval Research Logistics*, *Production and Operations Management*, *Manufacturing & Service Operations Management*
-- Residential Hall Tutor at HKUST, 2023- Present
+- Reviewer for *Manufacturing & Service Operations Management*, *Production and Operations Management*, *Naval Research Logistics*, *Service Science*
+- Residential Hall Tutor at HKUST, 2023 - Present
 
 # 🧬 Interests
 - Running: Full-Marathon runner at SCHKM 2025 (PB: 04:39:32), Half-Marathon runner at SCHKM 2024 (PB: 02:06:32)
